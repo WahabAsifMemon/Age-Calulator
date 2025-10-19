@@ -1,0 +1,2 @@
+{"event": "server_started", "host": "0.0.0.0", "port": 33135}
+{"remote_addr": "127.0.0.1", "method": "GET", "path": "/health", "headers": {"Host": "127.0.0.1:33135", "User-Agent": "curl/8.12.1", "Accept": "*/*"}, "content_length": 0}
